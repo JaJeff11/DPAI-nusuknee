@@ -1,0 +1,166 @@
+Ex00:
+JOB DESCRIPTION: PROMPT ENGINEER
+
+Job Title:
+Prompt Engineer
+
+Main Mission:
+Design, develop, and optimize prompts for Large Language Models (LLMs) to improve their accuracy, reliability, and relevance. Collaborate with technical and business teams to create effective AI-powered solutions that meet organizational needs.
+
+Required Skills:
+
+Technical Skills:
+- Strong understanding of LLMs, generative AI, and natural language processing.
+- Ability to design, test, and optimize prompts for different AI applications.
+- Basic programming skills in Python and familiarity with APIs.
+- Experience evaluating AI outputs and identifying errors, biases, and inconsistencies.
+
+Behavioral Skills:
+- Strong analytical and problem-solving abilities.
+- Excellent communication and teamwork skills.
+- Creativity and adaptability when working with new technologies.
+- Attention to detail and a willingness to learn continuously.
+
+Qualifications:
+- Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Linguistics, or a related field.
+- Experience with LLMs, prompt engineering, or AI projects is an advantage.
+- Certifications in AI, machine learning, or prompt engineering are desirable but not mandatory.
+
+Workplace:
+Hybrid work environment, combining on-site collaboration with remote work. Fully remote arrangements may be considered depending on the company's needs.
+
+Employment Conditions:
+- Full-time, permanent position.
+- Competitive salary and benefits.
+- Opportunities for professional development and continuous training.
+- Flexible working hours, depending on project requirements.
+
+Ex01:
+generate several slogan proposals for a company named "SpaceZ", It's a space company aimed to build a rocketship to fly to another galaxy
+
+"Beyond the Stars. Beyond Imagination."
+"The Next Frontier Starts Here."
+"Where the Impossible Becomes Reality."
+"Humanity's Next Giant Leap."
+"The Future Is Out There."
+"Go Beyond."
+"Reach the Unreachable."
+"Beyond Our Universe."
+"Space Has No Limits."
+"Next Galaxy. Next Era.""Taking Humanity Beyond the Stars."
+"One Mission. A Galaxy Beyond."
+"A New Galaxy Awaits."
+"Building Tomorrow's Cosmic Frontier."
+"From Earth to the Unknown."
+"Engineering the Future of Space Exploration."
+"Redefining the Limits of Space Travel."
+"Pioneering Humanity's Journey Beyond."
+"Innovation Without Universal Boundaries."
+"Advancing Humanity Across the Cosmos."
+
+Ex02:
+Dear Sir/Madam,
+I am writing to you to apply for your telemarketing position. I believe I am cut out for
+this because I like talking to people, and I am sure I can sell well. I have already worked
+in things where you have to talk, like at the checkout, so I already know how to do it.
+I am motivated to work for you, as I need a stable job. I know the phone well, and I am
+ready to start right away. If you give me my chance, I will prove myself useful.
+Looking forward to a quick response from you, I remain available to meet you if necessary.
+Best regards,
+
+transform this into a high-level, professional language.
+
+Ex03:
+Artificial intelligence (AI) systems are increasingly used in recruitment, particularly for pre-selecting CVs. However, despite their appearance of neutrality, these technologies can reproduce and even reinforce human biases. One of the main concerns about the use of AI in CV sorting is the way it can perpetuate discrimination based on characteristics such as age, gender, or ethnic origin.
+
+For example, an AI trained on historical data could learn to favor white candidates over 50 years old if, in the past, this group was overrepresented in the positions to be filled. The algorithm, based on this data, could conclude that this profile is the most likely to succeed, even if this simply reflects prejudices and discriminatory practices in the recruitment process. This bias can manifest subtly, for example, by giving exaggerated importance to certain experiences or training that are statistically more common among people in this group.
+
+Similarly, for positions perceived as traditionally female, such as nursing jobs, an AI could favor women’s CVs. If historical data shows that the majority of people in these positions were women, the algorithm could develop an association between the female gender and success in this type of role, potentially excluding qualified men.
+
+These biases are not intentional, but they are inherent in the operation of AIs that rely on past data. If the training data reflects inequalities or stereotypes, the algorithm’s decisions will be biased. It is therefore crucial to use diversified data and to set up bias correction mechanisms to prevent the AI from reproducing discriminatory patterns. Companies must also be vigilant in regularly evaluating the algorithms used in their recruitment processes to ensure that these tools contribute to greater fairness, rather than perpetuating existing inequalities.
+
+In short, the use of AIs in CV selection carries risks of bias related to age, gender, and ethnic origin. It is essential to take measures to ensure that these tools do not become amplifiers of injustices, but rather levers to promote inclusion and diversity.  
+
+translate to French, on the theme of the ethics of artificial intelligence (AI)
+
+L’éthique de l’intelligence artificielle (IA) dans le recrutement
+Les systèmes d’intelligence artificielle (IA) sont de plus en plus utilisés dans le domaine du recrutement, notamment pour effectuer une présélection des CV. Cependant, malgré leur apparente neutralité, ces technologies peuvent reproduire et même renforcer les biais humains. L’une des principales préoccupations liées à l’utilisation de l’IA dans le tri des CV est sa capacité à perpétuer des discriminations fondées sur des caractéristiques telles que l’âge, le genre ou l’origine ethnique.
+
+Par exemple, une IA entraînée à partir de données historiques pourrait apprendre à privilégier les candidats blancs de plus de 50 ans si, par le passé, ce groupe était surreprésenté dans les postes à pourvoir. Sur la base de ces données, l’algorithme pourrait conclure que ce profil est le plus susceptible de réussir, même si cela reflète simplement des préjugés et des pratiques discriminatoires dans le processus de recrutement. Ce biais peut se manifester de manière subtile, par exemple en accordant une importance excessive à certaines expériences professionnelles ou formations statistiquement plus fréquentes chez les personnes appartenant à ce groupe.
+
+De même, pour des postes traditionnellement considérés comme féminins, tels que les emplois dans le domaine des soins infirmiers, une IA pourrait privilégier les CV des femmes. Si les données historiques montrent que la majorité des personnes occupant ces postes étaient des femmes, l’algorithme pourrait établir une association entre le genre féminin et la réussite dans ce type de métier, risquant ainsi d’exclure des hommes pourtant qualifiés.
+
+Ces biais ne sont pas intentionnels, mais ils sont inhérents au fonctionnement des IA qui s’appuient sur des données passées. Si les données d’entraînement reflètent des inégalités ou des stéréotypes, les décisions de l’algorithme seront biaisées. Il est donc essentiel d’utiliser des données diversifiées et de mettre en place des mécanismes de correction des biais afin d’empêcher l’IA de reproduire des schémas discriminatoires. Les entreprises doivent également évaluer régulièrement les algorithmes utilisés dans leurs processus de recrutement pour s’assurer que ces outils contribuent à une plus grande équité, plutôt que de perpétuer les inégalités existantes.
+
+En conclusion, l’utilisation de l’IA dans la sélection des CV comporte des risques de biais liés à l’âge, au genre et à l’origine ethnique. Il est essentiel de prendre des mesures pour que ces outils ne deviennent pas des amplificateurs d’injustices, mais plutôt des leviers favorisant l’inclusion et la diversité.
+
+Ex04:
+Hello,
+
+I just received your request regarding the possibility of getting a refund on the product you bought from us. Unfortunately, after checking, we are not able to grant your request. Indeed, our return policy does not allow refunds in this kind of situation, especially after the deadline that was indicated in the purchase conditions.
+
+I understand that this situation can be disappointing, but we cannot grant you an exception. We do everything possible to satisfy our customer, but in this case, it’s impossible to go further with the refund request.
+
+Hoping that you will continue to trust our service, we remain at your disposal for any other question or concern.
+
+Best regards, [Your name] Customer Service
+
+transform this into an error-free, easy-to-read email, while ensuring professional and polished tone.
+
+Ex05:
+generate a several slides maximum of 5, for a popular science conference on deep learning.
+use this link as a references:https://en.wikipedia.org/wiki/Deep_learning
+
+Ex06:
+Life on Earth in 2076
+
+Introduction
+
+In 50 years, life on Earth will be different from today. Technology will become more advanced, and people will face new challenges. This scenario describes how people might live in 2076 based on current trends.
+
+Chapter 1: Environment
+
+Climate change will affect daily life. Many cities will have better flood protection and more green spaces. Renewable energy will become more common, helping reduce pollution. However, extreme weather will still be a serious problem.
+
+Chapter 2: Technology
+
+Artificial intelligence will be used in everyday life. People will use AI assistants for work, studying, and daily tasks. Robots will help with dangerous and repetitive jobs. However, people will still need to make important decisions themselves.
+
+Chapter 3: Work and Economy
+
+Many jobs will change because of automation. Some workers may lose their jobs, while new careers will appear. People will need to learn new skills throughout their lives. Technology will make businesses more productive, but economic inequality may remain.
+
+Chapter 4: Education
+
+Education will become more flexible. Students will use online lessons, virtual classrooms, and AI tutors. Teachers will focus more on helping students understand and apply knowledge. Learning will continue throughout adulthood.
+
+Chapter 5: Healthcare
+
+Medical technology will help doctors detect diseases earlier. People will have better access to online consultations and personalized treatments. Life expectancy may increase, but healthcare costs and unequal access will remain challenges.
+
+Chapter 6: Cities and Transportation
+
+Cities will become smarter and more environmentally friendly. Electric vehicles and public transportation will be widely used. Buildings will use less energy, and more green spaces will be created. However, affordable housing will still be a major issue.
+
+Chapter 7: Food and Water
+
+Farmers will use technology to grow food more efficiently. Some food will be produced in laboratories or indoor farms. Water recycling will become more important because of climate change. Food prices and shortages may still affect some regions.
+
+Chapter 8: Society and Communication
+
+People will communicate more easily through advanced technology. Real-time translation will help people from different countries understand each other. However, misinformation and excessive screen time may become bigger problems. Face-to-face relationships will remain important.
+
+Chapter 9: Government and Security
+
+Governments will use technology to provide public services more efficiently. Countries will cooperate on environmental and technological problems. However, cybercrime and privacy concerns will remain important issues.
+
+Chapter 10: Space Exploration
+
+Space exploration will continue to develop. Humans may visit the Moon and Mars for research. Satellites will help monitor weather and the environment. However, Earth will remain humanity's main home and most important responsibility.
+
+Conclusion
+
+Life in 2076 will be shaped by technology, climate change, and social development. People will enjoy many improvements, but challenges such as inequality and environmental problems will remain. The future will depend on how responsibly humanity uses technology and protects the planet.
+
+Ex07:
+Module 01 - complete
