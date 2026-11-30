@@ -1,0 +1,37 @@
+Ex00:
+Hello World!
+
+Ex01:
+I choose ChatGPT because I'm familiar with it
+
+Ex02:
+A large language model (LLM) learns patterns in language by training on vast amounts of text, adjusting billions of internal parameters to predict the next word or token. 
+When you ask a question, it uses those learned patterns and the context of your conversation to generate a response one token at a time. 
+Although it can produce remarkably human-like answers, it doesn't think or understand exactly like a human and can sometimes generate incorrect information.
+
+Ex03:
+AI began with early work in logic, mathematics, and computing, leading to the 1956 Dartmouth workshop that established AI as a research field. Despite early optimism, AI experienced two major winters due to unrealistic expectations and funding cuts, but later revived through expert systems, neural networks, and machine learning. 
+In the 2010s, deep learning advanced rapidly thanks to powerful computers and large datasets, leading to breakthroughs such as AlphaGo and GPT-3. 
+Today, AI research focuses on developing more capable systems while addressing ethical concerns, fairness, and safety.
+
+Ex04:
+The email thread discusses the risks of using Large Language Models (LLMs) and proposes a coordinated response to prevent data breaches and GDPR violations. 
+Marie Dupuis raises concerns about sensitive information being shared with external LLMs, while Jean Lefebvre recommends filtering systems, employee training, and an audit of past queries. 
+Claire Martin proposes a strict internal usage charter, and Thomas Durand suggests technical safeguards to restrict access to sensitive data. 
+CEO Nathalie Dupont supports these measures and calls for a meeting to formalize the actions and ensure employees are properly informed.
+
+Ex05:
+draft a short introductory paragraph about Google, with the limit of 500 characters
+
+Ex06:
+-Meeting on Fri. Nov. 15 with BuzzAI
+-Jean dir tech.
+-product presentation: analyzing the buzz around a product
+-discussion of a demo with the tech teams -> date to be set
+-budget evaluation for 2 months of surveillance by BuzzAI
+
+This is the notes taken during a client meeting.
+Draft a thank you and summary email of the discussions.
+
+Ex07:
+Module 00 - complete.
